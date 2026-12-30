@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SO2RMiniBridge.Core</AssemblyName>
+    <Version>0.3.36</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.IO.Ports" Version="10.0.16" />
+    <InternalsVisibleTo Include="SO2RMiniBridge" />
+    <InternalsVisibleTo Include="SO2RMiniPanel" />
+  </ItemGroup>
+</Project>

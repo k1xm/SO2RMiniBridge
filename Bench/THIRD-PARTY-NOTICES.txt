@@ -1,0 +1,4 @@
+The Bench harness is part of the SO2R Mini Bridge software, licensed under
+BSD-3-Clause. See LICENSE in this directory and the repository-level
+THIRD-PARTY-NOTICES.txt for the source dependency inventory and binary
+redistribution requirements.

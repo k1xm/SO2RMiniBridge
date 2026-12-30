@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SO2RMiniPanel", "Panel\SO2RMiniPanel.csproj", "{4D51D1EF-44C4-4A35-888A-AD4B85EF3001}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SO2RMiniBridge", "Bench\SO2RMiniBridge.csproj", "{4D51D1EF-44C4-4A35-888A-AD4B85EF3002}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SO2RMiniBridge.Core", "Bridge\SO2RMiniBridge.Core.csproj", "{4D51D1EF-44C4-4A35-888A-AD4B85EF3003}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3003}.Release|Any CPU.Build.0 = Release|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3001}.Release|Any CPU.Build.0 = Release|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {4D51D1EF-44C4-4A35-888A-AD4B85EF3002}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

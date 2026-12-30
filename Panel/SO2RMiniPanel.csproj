@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SO2RMiniPanel</AssemblyName>
+    <Version>0.3.36</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageReference Include="System.IO.Ports" Version="10.0.16" />
+    <ProjectReference Include="../Bridge/SO2RMiniBridge.Core.csproj" />
+    <Content Include="Assets/*.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
